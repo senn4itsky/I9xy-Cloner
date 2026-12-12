@@ -41,7 +41,7 @@ sweeps and settles instead of blinking.
 
 ## 🚀 Quick start
 
-**Ready-made exe** — grab `I9xy Cloner.exe` from [Releases](../../releases), double-click. No Python needed.
+**Ready-made exe** — grab `I9xy-Cloner.exe` from [Releases](../../releases), double-click. No Python needed.
 
 **From source**
 
